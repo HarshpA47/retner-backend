@@ -1,0 +1,203 @@
+[
+  {
+    "id": "1762599001478",
+    "campaignId": "test-1762598990666",
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-08T10:50:01.224Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "ip": "::1"
+  },
+  {
+    "id": "1762777923670",
+    "campaignId": 1762777914766,
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-10T12:32:03.670Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1762778347946",
+    "campaignId": 1762778337911,
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-10T12:39:07.946Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1762778949626",
+    "campaignId": 1762778942245,
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-10T12:49:09.626Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1762939646311",
+    "campaignId": 1762939640031,
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-12T09:27:26.312Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1762947220309",
+    "campaignId": "test-1762947216463",
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-12T11:33:40.310Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1762947227779",
+    "campaignId": "test-1762947224649",
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-12T11:33:47.779Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1762947235252",
+    "campaignId": "test-1762947233278",
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-12T11:33:55.252Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1763037841965",
+    "campaignId": 1763037836005,
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-13T12:44:01.965Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1763186334954",
+    "campaignId": "test-1763186331638",
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-15T05:58:54.954Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763188201166",
+    "campaignId": 1763114141226,
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T06:30:01.166Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1763188236477",
+    "campaignId": "test-1763186626577",
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T06:30:36.477Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763189254891",
+    "campaignId": "test-1763189251480",
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-15T06:47:34.891Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763191332647",
+    "campaignId": "test-1763191329269",
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-15T07:22:12.648Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763191361401",
+    "campaignId": "test-1763191358444",
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-15T07:22:41.401Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763197695126",
+    "campaignId": "test-1763197688559",
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-15T09:08:15.126Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763197925331",
+    "campaignId": "custom-1763190286956",
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T09:12:05.331Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763197925345",
+    "campaignId": "custom-1763190289469",
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T09:12:05.345Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763197925362",
+    "campaignId": "custom-1763190290434",
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T09:12:05.362Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763197925373",
+    "campaignId": "custom-1763190290957",
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T09:12:05.373Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763197925387",
+    "campaignId": "test-1763187689424",
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T09:12:05.387Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763197925416",
+    "campaignId": "test-1763190280526",
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T09:12:05.416Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763197925465",
+    "campaignId": "test-1763191323041",
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T09:12:05.465Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "1763197925648",
+    "campaignId": "test-1763187679229",
+    "action": "dismissed",
+    "buttonIndex": null,
+    "timestamp": "2025-11-15T09:12:05.648Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  },
+  {
+    "id": "1763371768225",
+    "campaignId": 1763371762435,
+    "action": "button-0",
+    "buttonIndex": 0,
+    "timestamp": "2025-11-17T09:29:28.225Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+  }
+]

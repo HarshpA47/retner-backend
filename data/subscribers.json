@@ -1,0 +1,478 @@
+[
+  {
+    "id": "1762778784223",
+    "endpoint": "subscriber-1762778784171-c3s5tlyc8",
+    "subscription": {
+      "endpoint": "subscriber-1762778784171-c3s5tlyc8",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-10T12:46:24.223Z",
+    "updatedAt": "2025-11-10T12:46:24.223Z"
+  },
+  {
+    "id": "1762778803482",
+    "endpoint": "subscriber-1762778803463-a0t0pleia",
+    "subscription": {
+      "endpoint": "subscriber-1762778803463-a0t0pleia",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-10T12:46:43.482Z",
+    "updatedAt": "2025-11-10T12:46:43.482Z"
+  },
+  {
+    "id": "1762939522867",
+    "endpoint": "subscriber-1762939522791-zymmj383k",
+    "subscription": {
+      "endpoint": "subscriber-1762939522791-zymmj383k",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T09:25:22.867Z",
+    "updatedAt": "2025-11-12T09:25:22.867Z"
+  },
+  {
+    "id": "1762939535023",
+    "endpoint": "subscriber-1762939535016-nx6oulg2o",
+    "subscription": {
+      "endpoint": "subscriber-1762939535016-nx6oulg2o",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T09:25:35.024Z",
+    "updatedAt": "2025-11-12T09:25:35.024Z"
+  },
+  {
+    "id": "1762941022511",
+    "endpoint": "subscriber-1762941022466-lqgud6c4a",
+    "subscription": {
+      "endpoint": "subscriber-1762941022466-lqgud6c4a",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T09:50:22.512Z",
+    "updatedAt": "2025-11-12T09:50:22.512Z"
+  },
+  {
+    "id": "1762941025455",
+    "endpoint": "subscriber-1762941025448-4wdhn32t2",
+    "subscription": {
+      "endpoint": "subscriber-1762941025448-4wdhn32t2",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T09:50:25.455Z",
+    "updatedAt": "2025-11-12T09:50:25.455Z"
+  },
+  {
+    "id": "1762941028315",
+    "endpoint": "subscriber-1762941028297-d1ax6839p",
+    "subscription": {
+      "endpoint": "subscriber-1762941028297-d1ax6839p",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T09:50:28.315Z",
+    "updatedAt": "2025-11-12T09:50:28.315Z"
+  },
+  {
+    "id": "1762944860483",
+    "endpoint": "subscriber-1762944860456-ifk6zkkl2",
+    "subscription": {
+      "endpoint": "subscriber-1762944860456-ifk6zkkl2",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T10:54:20.483Z",
+    "updatedAt": "2025-11-12T10:54:20.483Z"
+  },
+  {
+    "id": "1762946824412",
+    "endpoint": "subscriber-1762946824311-vt3vryn27",
+    "subscription": {
+      "endpoint": "subscriber-1762946824311-vt3vryn27",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T11:27:04.412Z",
+    "updatedAt": "2025-11-12T11:27:04.412Z"
+  },
+  {
+    "id": "1762947262211",
+    "endpoint": "subscriber-1762947262186-d0l2zmkoj",
+    "subscription": {
+      "endpoint": "subscriber-1762947262186-d0l2zmkoj",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T11:34:22.211Z",
+    "updatedAt": "2025-11-12T11:34:22.211Z"
+  },
+  {
+    "id": "1762953647429",
+    "endpoint": "subscriber-1762953647302-6yro5tza1",
+    "subscription": {
+      "endpoint": "subscriber-1762953647302-6yro5tza1",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T13:20:47.429Z",
+    "updatedAt": "2025-11-12T13:20:47.429Z"
+  },
+  {
+    "id": "1762953663193",
+    "endpoint": "subscriber-1762953663165-cebhq0hr3",
+    "subscription": {
+      "endpoint": "subscriber-1762953663165-cebhq0hr3",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T13:21:03.193Z",
+    "updatedAt": "2025-11-12T13:21:03.193Z"
+  },
+  {
+    "id": "1762953786444",
+    "endpoint": "subscriber-1762953786433-vtphu00ha",
+    "subscription": {
+      "endpoint": "subscriber-1762953786433-vtphu00ha",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T13:23:06.444Z",
+    "updatedAt": "2025-11-12T13:23:06.444Z"
+  },
+  {
+    "id": "1762953795394",
+    "endpoint": "subscriber-1762953795380-bzn0t0u5l",
+    "subscription": {
+      "endpoint": "subscriber-1762953795380-bzn0t0u5l",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T13:23:15.394Z",
+    "updatedAt": "2025-11-12T13:23:15.395Z"
+  },
+  {
+    "id": "1762953801762",
+    "endpoint": "subscriber-1762953801741-f6ns1i632",
+    "subscription": {
+      "endpoint": "subscriber-1762953801741-f6ns1i632",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T13:23:21.762Z",
+    "updatedAt": "2025-11-12T13:23:21.762Z"
+  },
+  {
+    "id": "1762953809939",
+    "endpoint": "subscriber-1762953809921-8r2srb086",
+    "subscription": {
+      "endpoint": "subscriber-1762953809921-8r2srb086",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-12T13:23:29.939Z",
+    "updatedAt": "2025-11-12T13:23:29.939Z"
+  },
+  {
+    "id": "1763030299022",
+    "endpoint": "subscriber-1763030298967-nf8u0zy7r",
+    "subscription": {
+      "endpoint": "subscriber-1763030298967-nf8u0zy7r",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-13T10:38:19.022Z",
+    "updatedAt": "2025-11-13T10:38:19.022Z"
+  },
+  {
+    "id": "1763030518630",
+    "endpoint": "subscriber-1763030518602-b4ejuqoom",
+    "subscription": {
+      "endpoint": "subscriber-1763030518602-b4ejuqoom",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-13T10:41:58.630Z",
+    "updatedAt": "2025-11-13T10:41:58.630Z"
+  },
+  {
+    "id": "1763033474041",
+    "endpoint": "subscriber-1763033473994-c84addvc0",
+    "subscription": {
+      "endpoint": "subscriber-1763033473994-c84addvc0",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-13T11:31:14.041Z",
+    "updatedAt": "2025-11-13T11:31:14.041Z"
+  },
+  {
+    "id": "1763034105215",
+    "endpoint": "subscriber-1763034105156-wfbrxvuo7",
+    "subscription": {
+      "endpoint": "subscriber-1763034105156-wfbrxvuo7",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-13T11:41:45.215Z",
+    "updatedAt": "2025-11-13T11:41:45.215Z"
+  },
+  {
+    "id": "1763111468287",
+    "endpoint": "subscriber-1763111468221-9xwayjvbl",
+    "subscription": {
+      "endpoint": "subscriber-1763111468221-9xwayjvbl",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-14T09:11:08.287Z",
+    "updatedAt": "2025-11-14T09:11:08.287Z"
+  },
+  {
+    "id": "1763111472165",
+    "endpoint": "subscriber-1763111472159-nrk70kj3y",
+    "subscription": {
+      "endpoint": "subscriber-1763111472159-nrk70kj3y",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-14T09:11:12.165Z",
+    "updatedAt": "2025-11-14T09:11:12.165Z"
+  },
+  {
+    "id": "1763114105263",
+    "endpoint": "subscriber-1763114105096-blanix75r",
+    "subscription": {
+      "endpoint": "subscriber-1763114105096-blanix75r",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-14T09:55:05.264Z",
+    "updatedAt": "2025-11-14T09:55:05.264Z"
+  },
+  {
+    "id": "1763114117808",
+    "endpoint": "subscriber-1763114117797-xm78hcu74",
+    "subscription": {
+      "endpoint": "subscriber-1763114117797-xm78hcu74",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-14T09:55:17.808Z",
+    "updatedAt": "2025-11-14T09:55:17.808Z"
+  },
+  {
+    "id": "1763120331734",
+    "endpoint": "subscriber-1763120331699-2suj9wm87",
+    "subscription": {
+      "endpoint": "subscriber-1763120331699-2suj9wm87",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-14T11:38:51.734Z",
+    "updatedAt": "2025-11-14T11:38:51.734Z"
+  },
+  {
+    "id": "1763183739603",
+    "endpoint": "subscriber-1763183739561-8cgvqs14n",
+    "subscription": {
+      "endpoint": "subscriber-1763183739561-8cgvqs14n",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-15T05:15:39.603Z",
+    "updatedAt": "2025-11-15T05:15:39.603Z"
+  },
+  {
+    "id": "1763187134538",
+    "endpoint": "subscriber-1763187134502-5zv8olpm7",
+    "subscription": {
+      "endpoint": "subscriber-1763187134502-5zv8olpm7",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-15T06:12:14.538Z",
+    "updatedAt": "2025-11-15T06:12:14.538Z"
+  },
+  {
+    "id": "1763189309434",
+    "endpoint": "subscriber-1763189309416-k0njsndee",
+    "subscription": {
+      "endpoint": "subscriber-1763189309416-k0njsndee",
+      "keys": {
+        "p256dh": "dummy-key",
+        "auth": "dummy-auth"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+    "browser": "Chrome",
+    "os": "Windows",
+    "device": "Desktop",
+    "subscribedAt": "2025-11-15T06:48:29.434Z",
+    "updatedAt": "2025-11-15T06:48:29.434Z"
+  }
+]
