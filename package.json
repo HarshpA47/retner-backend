@@ -1,0 +1,28 @@
+{
+  "name": "push-notification-server",
+  "version": "1.0.0",
+  "description": "Backend server for push notification campaign management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:mongodb": "node server_mongodb.js",
+    "dev": "nodemon server.js",
+    "dev:mongodb": "nodemon server_mongodb.js"
+  },
+  "keywords": [
+    "push-notifications",
+    "campaigns",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.21.2",
+    "mongoose": "^8.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
